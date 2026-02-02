@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine for Khun 💌</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #ffe6f2;
+            margin: 0;
+            padding-top: 80px;
+        }
+        h1 {
+            color: #d1005d;
+        }
+        #container {
+            margin-top: 40px;
+        }
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            margin: 10px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+        }
+        #yesBtn {
+            background-color: #ff4d88;
+            color: white;
+        }
+        #noBtn {
+            background-color: #cccccc;
+        }
+        #secret {
+            margin-top: 30px;
+            font-size: 20px;
+            color: #b30047;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Khun, will you be my Valentine? 💖</h1>
+    <h2>— From Zayar</h2>
+
+    <div id="container">
+        <button id="yesBtn">Yes 💘</button>
+        <button id="noBtn">No 😅</button>
+    </div>
+
+    <div id="secret">thank you xoxo</div>
+
+    <script>
+        const noBtn = document.getElementById("noBtn");
+        const yesBtn = document.getElementById("yesBtn");
+        const secret = document.getElementById("secret");
+
+        // Make the "No" button run away
+        noBtn.addEventListener("mouseover", () => {
+            const x = Math.random() * (window.innerWidth - 100);
+            const y = Math.random() * (window.innerHeight - 100);
+            noBtn.style.position = "absolute";
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        });
+
+        // When "Yes" is clicked, show secret message
+        yesBtn.addEventListener("click", () => {
+            secret.style.display = "block";
+        });
+    </script>
+
+</body>
+</html>
